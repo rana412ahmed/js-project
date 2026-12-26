@@ -1,0 +1,22 @@
+.dark{
+    background-color: black;
+    color: white;
+}
+.light{
+    background-color: white;
+    color: black;
+}
+.blue{
+    background-color: blue;
+    color: white;
+}
+
+body.dark button{
+    color: white;
+    background-color: rgba(71, 71, 71, 0.968);
+}
+
+body.blue button{
+    background-color: lightblue;
+    color: white;
+}
